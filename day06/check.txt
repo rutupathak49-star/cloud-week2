@@ -1,0 +1,15 @@
+Day 6 check, 29 Dec 2026 16:17
+OK      backup folder holds only the copy of shop.conf
+OK      tasks.txt has 2 lines and todo.txt is gone
+OK      command sheet: 30 of 30 explained
+OK      case: number of failed requests
+OK      case: the page that failed
+OK      case: first and last failure
+OK      case: the cause
+OK      case: your advice
+OK      timing.txt has your 5 times
+OK      web request: two answers
+OK      drawing: 7 arrows or more, with the words TCP, TLS and HTTP
+OK      two lines for your mentor
+12 of 12 done
+Finished. Now send your work to GitHub.
