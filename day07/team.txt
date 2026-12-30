@@ -1,0 +1,5 @@
+uid=1001(asha) gid=1003(asha) groups=1003(asha),1002(developers)
+uid=1002(ravi) gid=1005(ravi) groups=1005(ravi),1002(developers)
+uid=1003(meera) gid=1006(meera) groups=1006(meera),1004(support)
+uid=1004(imran) gid=1007(imran) groups=1007(imran),1004(support)
+uid=1005(sneha) gid=1008(sneha) groups=1008(sneha),1002(developers),1004(support)

@@ -1,0 +1,18 @@
+Day 7 check, 30 Dec 2026 07:41
+OK      3 invoices in office/invoices/2026
+OK      3 photos in office/photos
+OK      2 logs in office/logs
+OK      old-prices.txt in office, without a space in its name
+OK      no .tmp files left and uploads is gone
+OK      the backup holds the invoices
+OK      asha and ravi are in developers
+OK      meera and imran are in support
+OK      sneha is in both groups
+OK      team.sh makes 5 users and team.txt shows them
+OK      two answers about users
+OK      six address lines filled
+OK      no full public address in the report
+OK      two answers about addresses
+OK      two lines for your mentor
+15 of 15 done
+Finished. Now send your work to GitHub.
