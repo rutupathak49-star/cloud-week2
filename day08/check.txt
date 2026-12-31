@@ -1,0 +1,16 @@
+Day 8 check, 31 Dec 2026 10:37
+OK      website: everyone can read it, only you can change it
+OK      password file: only you can read it
+OK      start.sh can be started
+OK      shared folder belongs to the developers
+OK      asha wrote plan.txt into the shared folder
+OK      two answers about permissions
+OK      stock-sync is stopped
+OK      no web server left on port 8000
+OK      three answers about processes
+OK      subnet exercises: 10 of 10 right
+OK      office plan
+OK      your reason for the Sales subnet
+OK      two lines for your mentor
+13 of 13 done
+Finished. Now send your work to GitHub.
